@@ -1,0 +1,11 @@
+#;Part;KiCad package name;Part number / value;Notes;Quantity
+1;Op amp;SOT-353_SC-70-5;OPA323IDCKR;Very few vendors have it;5
+2;Rf;Resistor_SMD:R_0805_2012Metric;1 MΩ 0805;;4
+3;Cf;Capacitor_SMD:C_0805_2012Metric;6.8 pF 0805 ;;4
+4;Cf spares;Capacitor_SMD:C_0805_2012Metric;3.3 pF, 10 pF, 22 pF;;2
+5;R2;Resistor_SMD:R_0805_2012Metric;240 Ω 0805;;4
+6;R3;Resistor_SMD:R_0805_2012Metric;7.5 kΩ 0805;;4
+7;C2;Resistor_SMD:R_0805_2012Metric;1 µF 0805;;4
+8;Decoupling;Capacitor_SMD:C_0805_2012Metric;100 nF 0805;;4
+9;Photodiode;custom;BPW34;;3
+10;Headers;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Pin header 2.54 mm;;10
