@@ -64,10 +64,9 @@ The simulation files are in `/ltspice`.
 
 The plan is a two-layer board, with signals and components on top and a ground pour on both layers. Components are grouped to lower trace length, especially around the summing node at the inverting input. The photodiode is placed within a few mm of IN− and Rf + Cf straddle the op amp pins for a short feedback loop.
 
+![PCB top, V3](../media/PCB_top_post_routing)
 
-![PCB top, V3](../media/pcb_v3_top.png)
-
-## 5. Revision History — the V1 incident
+## 5. Revision History
 
 | Version | Change |
 |---|---|
