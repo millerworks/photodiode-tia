@@ -55,8 +55,8 @@ All simulations were run with the OPAx323 vendor model.
 | Cf sweep: 3.3 / 6.8 / 10 / 22 pF | Map the gain-bandwidth trade | −3 dB at 48 / **23** / 16 / 7 kHz; stable in every case |
 | Summing-node parasitic sweep | Sensitivity to layout-induced capacitance | No overshoot across the realistic layout range |
 
-![Step response, Cf = 6.8 pF](../media/sim_transient.png)
-![Cf sweep](../media/sim_cf_sweep.png)
+![Step response, Cf = 6.8 pF](media/sim_transient.png)
+![Cf sweep](media/sim_cf_sweep.png)
 
 The simulation files are in `/ltspice`.
 
@@ -64,7 +64,7 @@ The simulation files are in `/ltspice`.
 
 The plan is a two-layer board, with signals and components on top and a ground pour on both layers. Components are grouped to lower trace length, especially around the summing node at the inverting input. The photodiode is placed within a few mm of IN− and Rf + Cf straddle the op amp pins for a short feedback loop.
 
-![PCB top](../media/PCB_top_post_routing.png)
+![PCB top](media/PCB_top_post_routing.png)
 
 ## 5. Revision History
 
@@ -97,7 +97,7 @@ BOM (full CSV in `/bom`):
 
 ## 7. Validation Plan and finalized PCB
 
-![PCB after soldering](../media/pcb.png)
+![PCB after soldering](media/pcb.png)
 
 Bench setup: PSU at 3.3 V with current limit ≈ 20–30 mA, DMM on VOUT, flashlight for stimulus.
 
