@@ -1,0 +1,20 @@
+** Profile: "SCHEMATIC1-DC_Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\DC_Simulation.sim ] 
+
+** Creating circuit file "DC_Simulation.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "C:/Users/a0227588/Documents/Spice Models/OPAx323 Other/OPAx323.lib" 
+* From [PSPICE NETLIST] section of C:\SPB_Data-Silent\cdssetup\OrCAD_PSpice\23.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN I_Iin 0 2.4u 10n 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+.END

@@ -1,0 +1,271 @@
+
+**** 03/26/24 13:26:03 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-AC_Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\AC_Simul
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "AC_Simulation.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "C:/Users/a0227588/Documents/Spice Models/OPAx323 Other/OPAx323.lib" 
+* From [PSPICE NETLIST] section of C:\SPB_Data-Silent\cdssetup\OrCAD_PSpice\23.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.AC DEC 10 10 100MEG
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source OPAX323
+X_U1         N00370 N00199 N00272 0 OUT OPAX323
+C_C1         N00199 OUT  3.3p  TC=0,0 
+R_R1         N00199 OUT  2MEG TC=0,0 
+V_V1         N00272 0 5
+R_R2         N00370 N00272  13.7k TC=0,0 
+R_R3         0 N00370  280 TC=0,0 
+C_C2         0 N00370  1u  TC=0,0 
+C_C3         0 N00199  11p  TC=0,0 
+I_Iin         N00199 0 DC 1u AC 1Aac 
+
+**** RESUMING AC_Simulation.cir ****
+.END
+
+INFO(ORPSIM-16573): AC analysis does not support expression evaluation at each frequency. ABM devices with non-linear operations will be evaluated only at bias point.
+
+**** 03/26/24 13:26:03 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-AC_Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\AC_Simul
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U2.DVN   X_U1.X_U18.DVNF X_U1.X_U19.DVNF 
+          IS  100.000000E-18  100.000000E-18  100.000000E-18 
+          KF   31.622780E-12  316.227800E-15  316.227800E-15 
+
+
+**** 03/26/24 13:26:03 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-AC_Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\AC_Simul
+
+
+ ****     Resistor MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.R_NOISELESS 
+  T_Measured   27            
+   T_Current -270            
+           R    1            
+
+
+**** 03/26/24 13:26:03 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-AC_Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\AC_Simul
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_S7._S7   X_U1.X_S4._S4   X_U1.X_S1._S1   X_U1.X_S2._S2   
+         RON   50                .01           50              50            
+        ROFF    1.000000E+12    1.000000E+12    1.000000E+12    1.000000E+12 
+         VON     .5              .01             .5              .5          
+        VOFF     .1             0                .1              .1          
+
+
+               X_U1.X_S5._S5   X_U1.X_S3._S3   X_U1.X_S6._S6   X_U1.X_S8._S8   
+         RON    1.000000E-03     .01           50              50            
+        ROFF    1.000000E+12    1.000000E+12    1.000000E+12    1.000000E+12 
+         VON     .5              .01             .5            20            
+        VOFF     .1             0                .1              .1          
+
+
+               X_U1.X_S9._S9   
+         RON   50            
+        ROFF    1.000000E+12 
+         VON   20            
+        VOFF     .1          
+
+
+**** 03/26/24 13:26:03 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-AC_Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\AC_Simul
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  OUT)    2.0907  (N00199)     .1003 (N00272)    5.0000 (N00370)     .1001     
+
+(X_U1.H1N)   -2.3793                  (X_U1.H1P)   -2.3793                      
+
+(X_U1.H2N)    6.4607                  (X_U1.H2P)    6.4607                      
+
+(X_U1.MID)    2.5000                  (X_U1.ESDN)     .1003                     
+
+(X_U1.ESDP)     .1001                 (X_U1.VCCB)    5.0000                     
+
+(X_U1.VCLP)    2.0407                 (X_U1.VEEB) 2.500E-06                     
+
+(X_U1.CLAMP)    2.0407                (X_U1.SW_OL)    2.5000                    
+
+(X_U1.VIMON)    2.5010                (X_U1.N31707)     .1001                   
+
+(X_U1.N32187)    5.1500               (X_U1.N32290)     .1003                   
+
+(X_U1.N32413)    -.2000               (X_U1.N32537)     .1003                   
+
+(X_U1.N33534)    5.0000               (X_U1.N33827)    2.5000                   
+
+(X_U1.N33939) 2.503E-06               (X_U1.N37071)    2.4726                   
+
+(X_U1.N37081)    2.5000               (X_U1.N38785)     .1003                   
+
+(X_U1.N38807)     .1003               (X_U1.N39409) 752.5E-06                   
+
+(X_U1.N39419)    2.5000               (X_U1.N40097)     .1003                   
+
+(X_U1.N40104)     .1003               (X_U1.N40248)    2.5000                   
+
+(X_U1.N40382)    4.9992               (X_U1.N51136)   -2.0442                   
+
+(X_U1.N51146)    1.6404               (X_U1.N51228)    2.4990                   
+
+(X_U1.N51374)    2.0407               (X_U1.N51434)   -1.9698                   
+
+(X_U1.N51448)    2.0907               (X_U1.N54998)    4.9750                   
+
+(X_U1.N57291)    4.9750               (X_U1.N59310)     .0250                   
+
+(X_U1.N59381)     .0250               (X_U1.N64955)    2.5000                   
+
+(X_U1.N64959)    2.5000               (X_U1.N64963)    2.5000                   
+
+(X_U1.N64967)    2.5000               (X_U1.N67728)  102.5000                   
+
+(X_U1.N69572)  -92.5000               (X_U1.N75692)   -2.3793                   
+
+(X_U1.N77563)    6.4607               (X_U1.N84203)   57.5000                   
+
+(X_U1.N84781)    2.5000               (X_U1.N84799)    2.5000                   
+
+(X_U1.N85121)  -52.5000               (X_U1.N87252)    2.5000                   
+
+(X_U1.N87259)    2.5000               (X_U1.N90724)    2.0407                   
+
+(X_U1.VOUT_S)    2.0907               (X_U1.VSENSE)    2.0407                   
+
+(X_U1.X_U2.3)    0.0000               (X_U1.X_U2.4)    0.0000                   
+
+(X_U1.X_U2.5)    0.0000               (X_U1.X_U2.6)    0.0000                   
+
+(X_U1.X_U2.7)     .8338               (X_U1.X_U2.8)     .8338                   
+
+(X_U1.N100448)    2.5000              (X_U1.N100593)    2.5000                  
+
+(X_U1.N100609)    2.5000              (X_U1.N102824)    2.5000                  
+
+(X_U1.N104951)    2.5000              (X_U1.N113674)    2.0407                  
+
+(X_U1.N115625)     .1003              (X_U1.N120363)    2.0907                  
+
+(X_U1.N124169)    2.5010              (X_U1.N130481)    2.5000                  
+
+(X_U1.N130485)    2.5000              (X_U1.N130613)    2.5000                  
+
+(X_U1.N130625)    2.5000              (X_U1.VCC_CLP)    4.9750                  
+
+(X_U1.VEE_CLP)     .0250              (X_U1.X_U18.3)    0.0000                  
+
+(X_U1.X_U18.4)    0.0000              (X_U1.X_U18.5)    0.0000                  
+
+(X_U1.X_U18.6)    0.0000              (X_U1.X_U18.7)     .8338                  
+
+(X_U1.X_U18.8)     .8338              (X_U1.X_U19.3)    0.0000                  
+
+(X_U1.X_U19.4)    0.0000              (X_U1.X_U19.5)    0.0000                  
+
+(X_U1.X_U19.6)    0.0000              (X_U1.X_U19.7)     .8338                  
+
+(X_U1.X_U19.8)     .8338              (X_U1.CL_CLAMP)    2.0407                 
+
+(X_U1.CLAW_CLAMP)    2.0407           
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -1.959E-03
+    X_U1.V_Vos   1.053E-14
+    X_U1.V_VCM_MAX  -2.651E-12
+    X_U1.V_VCM_MIN   2.700E-12
+    X_U1.V_V_ORn   0.000E+00
+    X_U1.V_V_ORp   0.000E+00
+    X_U1.V_V_ISCn   9.500E-11
+    X_U1.V_V_GRn   5.500E-11
+    X_U1.V_V_ISCp  -1.000E-10
+    X_U1.V_V_GRp  -5.500E-11
+    X_U1.X_H1.VH_H1   4.429E-09
+    X_U1.X_H2.VH_H2  -4.429E-09
+    X_U1.X_H3.VH_H3   9.944E-07
+
+    TOTAL POWER DISSIPATION   9.79E-03  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/26/24 13:26:03 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-AC_Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\AC_Simul
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .03
+

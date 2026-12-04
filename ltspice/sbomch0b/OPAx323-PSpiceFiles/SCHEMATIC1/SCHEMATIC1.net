@@ -1,0 +1,10 @@
+* source OPAX323
+X_U1         N00370 N00199 N00272 0 OUT OPAX323
+C_C1         N00199 OUT  3.3p  TC=0,0 
+R_R1         N00199 OUT  2MEG TC=0,0 
+V_V1         N00272 0 5
+R_R2         N00370 N00272  13.7k TC=0,0 
+R_R3         0 N00370  280 TC=0,0 
+C_C2         0 N00370  1u  TC=0,0 
+C_C3         0 N00199  11p  TC=0,0 
+I_Iin         N00199 0 DC 1u AC 1Aac 

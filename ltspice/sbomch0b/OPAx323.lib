@@ -1,0 +1,414 @@
+* OPAx323 - Rev. A
+* Created by Robert Clifton 3/15/2024
+* Created with Green-Williams-Lis Op Amp Macro-model Architecture
+* Copyright 202 by Texas Instruments Corporation
+******************************************************
+* MACRO-MODEL SIMULATED PARAMETERS:
+******************************************************
+* Note: Offset voltage not correctly modeled in PSpice for TI
+* OPEN-LOOP GAIN AND PHASE VS. FREQUENCY  WITH RL, CL EFFECTS (Aol)
+* UNITY GAIN BANDWIDTH (GBW)
+* INPUT COMMON-MODE REJECTION RATIO VS. FREQUENCY (CMRR)
+* POWER SUPPLY REJECTION RATIO VS. FREQUENCY (PSRR)
+* DIFFERENTIAL INPUT IMPEDANCE (Zid)
+* COMMON-MODE INPUT IMPEDANCE (Zic)
+* OPEN-LOOP OUTPUT IMPEDANCE VS. FREQUENCY (Zo)
+* OUTPUT CURRENT THROUGH THE SUPPLY (Iout)
+* INPUT VOLTAGE NOISE DENSITY VS. FREQUENCY (en)
+* OUTPUT VOLTAGE SWING vs. OUTPUT CURRENT (Vo)
+* SHORT-CIRCUIT OUTPUT CURRENT (Isc)
+* QUIESCENT CURRENT (Iq)
+* SETTLING TIME VS. CAPACITIVE LOAD (ts)
+* SLEW RATE (SR)
+* SMALL SIGNAL OVERSHOOT VS. CAPACITIVE LOAD
+* LARGE SIGNAL RESPONSE
+* OVERLOAD RECOVERY TIME (tor)
+* INPUT BIAS CURRENT (Ib)
+* INPUT OFFSET CURRENT (Ios)
+* INPUT OFFSET VOLTAGE (Vos)
+* INPUT COMMON-MODE VOLTAGE RANGE (Vcm)
+* INPUT/OUTPUT ESD CELLS (ESDin, ESDout)
+******************************************************
+.subckt OPAx323 IN+ IN- VCC VEE OUT
+* source OPAX323_MODEL
+* PSpice Text Block on OPAx323_Model PAGE1
+.MODEL R_NOISELESS RES (T_ABS=-270)
+***
+C_C_CMN         MID ESDN  1p  TC=0,0 
+C_C_DIFF         ESDN ESDP  2p  TC=0,0 
+C_C_CMP         ESDP MID  1p  TC=0,0 
+V_Vos         N38785 N31707 121.9u
+I_I1         N31707 MID DC .5p  
+I_I2         ESDN MID DC -.05p  
+X_U1         N40104 MID N32290 MID N32187 N32413 VCCS_EXT_LIM
+V_VCM_MAX         N32187 VCCB .15
+V_VCM_MIN         N32413 VEEB -.2
+C_C1         MID N32537  1f  TC=0,0 
+G_G1         VCCB 0 VCC 0 -1
+G_G2         VEEB 0 VEE 0 -1
+E_E1         MID 0 N33827 0 1
+I_I_Q         VCC VEE DC 1.6m  
+C_C2         0 N33534  1f  TC=0,0 
+C_C3         0 N33827  1  TC=0,0 
+C_C4         0 N33939  1f  TC=0,0 
+X_U2         ESDP N31707 VNSE 
+C_C5         N37071 N37081  45.47p  TC=0,0 
+G_G3         N37071 MID ESDP MID -11.4m
+G_G_CMR         N38807 N38785 N37081 MID -1m
+G_G4         N39409 MID VEEB MID -999.7m
+C_C6         N39409 N39419  5.895p  TC=0,0 
+G_G_PSR         N40104 N40097 N40248 N39419 -1m
+C_C7         N40248 N40382  5.895p  TC=0,0 
+G_G5         N40382 MID VCCB MID -999.7m
+X_IQn_VCCS_LIM         MID VIMON VEE MID VCCS_LIMIT_IQ 
+C_C25         MID N130613  1f  TC=0,0 
+C_C13         MID N64967  1f  TC=0,0 
+G_G14         CL_CLAMP MID CLAW_CLAMP MID -1m
+X_S7    OUT VCC OUT VCC OPAx323_Model_S7 
+G_G7         N51374 MID VSENSE MID -1u
+X_S4    CLAMP H2P CLAMP H2P OPAx323_Model_S4 
+C_C10         MID N51374  2.4f  TC=0,0 
+V_V_ORn         N75692 VCLP -4.42
+G_G10         H1N MID N75692 MID -1
+X_H1    H1P H1N N102824 MID OPAx323_Model_H1 
+X_U6         N51228 MID MID CLAMP AOL_2
+X_H2    H2P H2N N104951 MID OPAx323_Model_H2 
+C_C22         VOUT_S MID  10p  TC=0,0 
+X_U13         N84203 N85121 N90724 MID N84799 N84781 CLAMP_AMP_HI
+C_C21         VCLP MID  100p  TC=0,0 
+X_H3    N51448 OUT N124169 MID OPAx323_Model_H3 
+V_V_ORp         N77563 VCLP 4.42
+V_V_ISCn         N69572 MID -95
+X_S1    VEE ESDN VEE ESDN OPAx323_Model_S1 
+C_C15         N87252 MID  1f  TC=0,0 
+X_U9         VIMON MID N54998 VCCB CLAWP
+X_U7         N51146 MID MID N51434 ZO_SRC
+C_C18         MID SW_OL  100p  TC=0,0 
+X_S2    VEE ESDP VEE ESDP OPAx323_Model_S2 
+G_G8         VCC_CLP MID N57291 MID -1m
+X_U8         MID VIMON VEEB N59310 CLAWN
+C_C17         N90724 MID  1f  TC=0,0 
+X_U5         N32537 N115625 MID N51228 AOL_1
+C_C20         MID N100593  1p  TC=0,0 
+C_C19         MID N100609  1p  TC=0,0 
+C_C24         N130485 MID  1f  TC=0,0 
+X_U10         N64955 N64967 CL_CLAMP MID CL_SRC
+V_V_GRn         N85121 MID -55
+C_C14         N64955 MID  1f  TC=0,0 
+C_C8         N51136 N51146  45.47n  TC=0,0 
+G_G13         CLAW_CLAMP MID N51374 MID -1m
+G_G11         H2N MID N77563 MID -1
+G_G6         N51136 MID CL_CLAMP N51448 -90.91
+E_E2         N113674 MID CL_CLAMP MID 1
+C_C12         MID N59381  1f  TC=0,0 
+C_C23         VIMON MID  10p  TC=0,0 
+C_C11         N57291 MID  1f  TC=0,0 
+G_G12         VSENSE MID CLAMP MID -1m
+G_G9         VEE_CLP MID N59381 MID -1m
+X_U12         N87252 N87259 CLAMP MID VCCS_LIM_GR
+X_U15         VCC_CLP VEE_CLP VOUT_S MID N130481 N130625 CLAMP_AMP_LO
+C_C16         MID N87259  1f  TC=0,0 
+C_C9         MID CLAMP  247p  TC=0,0 
+E_E3         N120363 MID OUT MID 1
+X_U11         N67728 N69572 VIMON MID N64959 N64963 CLAMP_AMP_LO
+X_U14         MID N100448 N100593 N100609 OL_SENSE
+X_S5    SW_OL MID N51136 N51146 OPAx323_Model_S5 
+X_IQp_VCCS_LIM         VIMON MID MID VCC VCCS_LIMIT_IQ 
+X_S3    H1P CLAMP H1P CLAMP OPAx323_Model_S3 
+X_S6    VEE OUT VEE OUT OPAx323_Model_S6 
+V_V_ISCp         N67728 MID 100
+V_V_GRp         N84203 MID 55
+X_U17         N130485 N130613 CLAW_CLAMP MID VCCS_LIM_3
+X_S8    ESDN VCC ESDN VCC OPAx323_Model_S8 
+X_S9    ESDP VCC ESDP VCC OPAx323_Model_S9 
+X_U18         MID ESDN FEMT 
+X_U19         N31707 MID FEMT 
+R_R12         IN+ ESDP R_NOISELESS 10m
+R_R11         IN- ESDN R_NOISELESS 10m
+R_R13         ESDP MID R_NOISELESS 1T
+R_R14         MID ESDN R_NOISELESS 1T
+R_R1         MID N37071 R_NOISELESS 1
+R_R72         VCC_CLP MID R_NOISELESS 1T
+R_R73         N130481 MID R_NOISELESS 1
+R_R77         MID VEE_CLP R_NOISELESS 1T
+R_R76         MID N130625 R_NOISELESS 1
+R_R74         N130485 N130481 R_NOISELESS 1m
+R_R75         N130613 N130625 R_NOISELESS 1m
+R_R2         N37081 N37071 R_NOISELESS 100MEG
+R_R26         N38807 N38785 R_NOISELESS 1k
+R_R27         N40097 N38807 R_NOISELESS 1m
+R_R28         N115625 ESDN R_NOISELESS 1m
+R_R3         N37081 MID R_NOISELESS 17.5k
+R_R17         N32537 N32290 R_NOISELESS 1m
+R_R20         N33534 VCCB R_NOISELESS 1m
+R_R25         VEEB N33939 R_NOISELESS 1m
+R_R21         N33827 N33534 R_NOISELESS 1MEG
+R_R23         N33939 N33827 R_NOISELESS 1MEG
+R_R24         VEEB 0 R_NOISELESS 1
+R_R19         VCCB 0 R_NOISELESS 1
+R_R22         N33827 0 R_NOISELESS 1T
+R_R42         N59310 VEEB R_NOISELESS 1k
+R_R39         VCCB N54998 R_NOISELESS 1k
+R_R41         MID VCC_CLP R_NOISELESS 1k
+R_R44         VEE_CLP MID R_NOISELESS 1k
+R_R43         N59310 N59381 R_NOISELESS 1m
+R_R40         N54998 N57291 R_NOISELESS 1m
+R_R45         N64959 N64955 R_NOISELESS 1m
+R_R46         N64963 N64967 R_NOISELESS 1m
+R_R53         VSENSE N90724 R_NOISELESS 1m
+R_R57         N84799 N87252 R_NOISELESS 1m
+R_R58         N84781 N87259 R_NOISELESS 1m
+R_R61         N100448 SW_OL R_NOISELESS 100
+R_R63         N102824 N100593 R_NOISELESS 100
+R_R62         N104951 N100609 R_NOISELESS 100
+R_R60         MID N100448 R_NOISELESS 1
+R_R51         MID H1N R_NOISELESS 1
+R_R52         MID H2N R_NOISELESS 1
+R_R55         MID N84781 R_NOISELESS 1
+R_R54         N84799 MID R_NOISELESS 1
+R_R47         MID N64963 R_NOISELESS 1
+R_R48         N64959 MID R_NOISELESS 1
+R_R50         N67728 MID R_NOISELESS 1T
+R_R49         MID N69572 R_NOISELESS 1T
+R_R59         MID N85121 R_NOISELESS 1T
+R_R56         N84203 MID R_NOISELESS 1T
+R_R15         N32187 MID R_NOISELESS 1T
+R_R18         MID N32413 R_NOISELESS 1T
+R_R16         MID N32290 R_NOISELESS 1
+R_R30         MID N39409 R_NOISELESS 1
+R_R35         MID N40382 R_NOISELESS 1
+R_R33         MID N40248 R_NOISELESS 562.5
+R_R31         MID N39419 R_NOISELESS 562.5
+R_R29         N39419 N39409 R_NOISELESS 100MEG
+R_R34         N40382 N40248 R_NOISELESS 100MEG
+R_R32         N40104 N40097 R_NOISELESS 1k
+R_R71         MID N124169 R_NOISELESS 1T
+R_R68         MID N120363 R_NOISELESS 1T
+R_R5         N51448 N51434 R_NOISELESS 33k
+R_R4         N51146 N51136 R_NOISELESS 10k
+R_R37         N51228 MID R_NOISELESS 1MEG
+R_R38         MID CLAMP R_NOISELESS 1MEG
+R_R65         MID VSENSE R_NOISELESS 1k
+R_R36         MID N51374 R_NOISELESS 1MEG
+R_R66         MID CLAW_CLAMP R_NOISELESS 1k
+R_R67         MID CL_CLAMP R_NOISELESS 1k
+R_R69         N120363 VOUT_S R_NOISELESS 100
+R_R70         N124169 VIMON R_NOISELESS 100
+R_R8         MID N51146 R_NOISELESS 2.333k
+R_R64         N113674 VCLP R_NOISELESS 100
+R_R9         N51448 MID R_NOISELESS 3.3k
+R_R7         N51434 MID R_NOISELESS 1
+R_R6         N51136 MID R_NOISELESS 1
+.ends OPAx323
+.subckt OPAx323_Model_S7 1 2 3 4  
+S_S7         3 4 1 2 _S7
+RS_S7         1 2 1G
+.MODEL         _S7 VSWITCH Roff=1T Ron=50 Voff=100m Von=500m
+.ends OPAx323_Model_S7
+
+.subckt OPAx323_Model_S4 1 2 3 4  
+S_S4         3 4 1 2 _S4
+RS_S4         1 2 1G
+.MODEL         _S4 VSWITCH Roff=1T Ron=10m Voff=0 Von=10m
+.ends OPAx323_Model_S4
+
+.subckt OPAx323_Model_H1 1 2 3 4  
+H_H1         3 4 VH_H1 -1
+VH_H1         1 2 0V
+.ends OPAx323_Model_H1
+
+.subckt OPAx323_Model_H2 1 2 3 4  
+H_H2         3 4 VH_H2 1
+VH_H2         1 2 0V
+.ends OPAx323_Model_H2
+
+.subckt OPAx323_Model_H3 1 2 3 4  
+H_H3         3 4 VH_H3 1k
+VH_H3         1 2 0V
+.ends OPAx323_Model_H3
+
+.subckt OPAx323_Model_S1 1 2 3 4  
+S_S1         3 4 1 2 _S1
+RS_S1         1 2 1G
+.MODEL         _S1 VSWITCH Roff=1T Ron=50 Voff=100m Von=500m
+.ends OPAx323_Model_S1
+
+.subckt OPAx323_Model_S2 1 2 3 4  
+S_S2         3 4 1 2 _S2
+RS_S2         1 2 1G
+.MODEL         _S2 VSWITCH Roff=1T Ron=50 Voff=100m Von=500m
+.ends OPAx323_Model_S2
+
+.subckt OPAx323_Model_S5 1 2 3 4  
+S_S5         3 4 1 2 _S5
+RS_S5         1 2 1G
+.MODEL         _S5 VSWITCH Roff=1T Ron=1m Voff=100m Von=500m
+.ends OPAx323_Model_S5
+
+.subckt OPAx323_Model_S3 1 2 3 4  
+S_S3         3 4 1 2 _S3
+RS_S3         1 2 1G
+.MODEL         _S3 VSWITCH Roff=1T Ron=10m Voff=0 Von=10m
+.ends OPAx323_Model_S3
+
+.subckt OPAx323_Model_S6 1 2 3 4  
+S_S6         3 4 1 2 _S6
+RS_S6         1 2 1G
+.MODEL         _S6 VSWITCH Roff=1T Ron=50 Voff=100m Von=500m
+.ends OPAx323_Model_S6
+
+.subckt OPAx323_Model_S8 1 2 3 4  
+S_S8         3 4 1 2 _S8
+RS_S8         1 2 1G
+.MODEL         _S8 VSWITCH Roff=1T Ron=50 Voff=100m Von=20V
+.ends OPAx323_Model_S8
+
+.subckt OPAx323_Model_S9 1 2 3 4  
+S_S9         3 4 1 2 _S9
+RS_S9         1 2 1G
+.MODEL         _S9 VSWITCH Roff=1T Ron=50 Voff=100m Von=20V
+.ends OPAx323_Model_S9
+.subckt ZO_SRC VC+ VC- IOUT+ IOUT-
+.param Gain = 5.2
+.param Ipos = 7260
+.param Ineg = -7260
+G1 IOUT+ IOUT- VALUE={LIMIT(Gain*V(VC+,VC-),Ineg,Ipos)}
+.ends
+.subckt AOL_1 VC+ VC- IOUT+ IOUT-
+.param Gain = 1e-4
+.param Ipos = .5
+.param Ineg = -.5
+G1 IOUT+ IOUT- VALUE={LIMIT(Gain*V(VC+,VC-),Ineg,Ipos)}
+.ends
+.subckt AOL_2 VC+ VC- IOUT+ IOUT-
+.param Gain = 4.616e-4
+.param Ipos = 8.49e-3
+.param Ineg = -8.49e-3
+G1 IOUT+ IOUT- VALUE={LIMIT(Gain*V(VC+,VC-),Ineg,Ipos)}
+.ends
+.subckt VNSE 1 2
+.param FLW=10
+.param NLF=69
+.param NVR=5.3
+.param GLF={PWR(FLW,0.25)*NLF/1164}
+.param RNV={1.184*PWR(NVR,2)}
+.model DVN D KF={PWR(FLW,0.5)/1E11} IS=1.0e-16
+* Circuit connections
+I1 0 7 10e-3
+I2 0 8 10e-3
+D1 7 0 DVN
+D2 8 0 DVN
+E1 3 6 7 8 {GLF}
+R1 3 0 1e9
+R2 3 0 1e9
+R3 3 6 1e9
+E2 6 4 5 0 10
+R4 5 0 {RNV}
+R5 5 0 {RNV}
+R6 3 4 1e9
+R7 4 0 1e9
+E3 1 2 3 4 1
+.ends
+* FEMT - input current noise in fA/rt-Hz
+.subckt FEMT 1 2
+* Input variables
+* Set up 1/f noise
+* FLWF = 1/f frequency in Hz
+.param FLWF=1e-3
+* NLFF = current noise density at 1/f frequency in fA/rt(Hz)
+.param NLFF=20
+* Set up broadband noise
+* NVRF = broadband current noise density in fA/rt(Hz)
+.param NVRF=20
+* Calculated values
+.param GLFF={PWR(FLWF,0.25)*NLFF/1164}
+.param RNVF={1.184*PWR(NVRF,2)}
+.model DVNF D KF={PWR(FLWF,0.5)/1e11} IS=1.0e-16
+* Circuit connections
+I1 0 7 10e-3
+I2 0 8 10e-3
+D1 7 0 DVNF
+D2 8 0 DVNF
+E1 3 6 7 8 {GLFF}
+R1 3 0 1e9
+R2 3 0 1e9
+R3 3 6 1e9
+E2 6 4 5 0 10
+R4 5 0 {RNVF}
+R5 5 0 {RNVF}
+R6 3 4 1e9
+R7 4 0 1e9
+G1 1 2 3 4 1e-6
+.ends
+* Voltage-controlled current source with external limits - Vcm clamp
+.subckt VCCS_EXT_LIM VIN+ VIN- IOUT- IOUT+ VP+ VP-
+.param Gain = 1
+G1 IOUT+ IOUT- VALUE={LIMIT(Gain*V(VIN+,VIN-),V(VP-,VIN-), V(VP+,VIN-))}
+.ends
+.subckt CLAWp VC+ VC- IOUT+ IOUT-
+G1 IOUT+ IOUT- TABLE {abs(V(VC+,VC-))} =
++(0.00E+00, 2.50E-05)
++(8.78E+00, 7.71e-05)
++(5.96E+01, 6.82e-04)
++(7.24E+01, 8.86e-04)
++(8.52E+01, 1.15e-03)
++(9.57E+01, 1.52e-03)
++(9.93E+01, 1.73e-03)
+.ends
+.subckt CLAWn VC+ VC- IOUT+ IOUT-
+G1 IOUT+ IOUT- TABLE {abs(V(VC+,VC-))} =
++(0.00E+00, 2.50E-05)
++(8.41E+00, 5.66E-05)
++(3.23E+01, 2.43E-04)
++(5.66E+01, 4.56E-04)
++(8.05E+01, 7.54E-04)
++(8.99E+01, 9.58E-04)
++(9.42E+01, 1.17E-03)
+.ends
+* Voltage-controlled current source with limits - claw clamp
+.subckt CL_SRC VC+ VC- IOUT+ IOUT-
+.param Gain = 1
+.param Ipos = 0.4
+.param Ineg = -0.4
+G1 IOUT+ IOUT- VALUE={LIMIT(Gain*V(VC+,VC-),Ineg,Ipos)}
+.ends
+* Clamp amp - claw and current limit clamp
+.subckt CLAMP_AMP_LO VC+ VC- VIN COM VO+ VO-
+*  pins     Clamp V+  Clamp V-  Vin  COM   Vout+  Vout-
+.param G=1
+* Output G(COM,0) when condition not met
+GVo+ COM Vo+ Value = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}
+GVo- COM Vo- Value = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}
+.ends
+* Clamp amp - overload and gross clamp
+.subckt CLAMP_AMP_HI VC+ VC- VIN COM VO+ VO-
+*  pins     Clamp V+  Clamp V-  Vin  COM   Vout+  Vout-
+.param G=10
+* Output G(COM,0) when condition not met
+GVo+ COM Vo+ Value = {IF(V(VIN,COM)>V(VC+,COM),((V(VIN,COM)-V(VC+,COM))*G),0)}
+GVo- COM Vo- Value = {IF(V(VIN,COM)<V(VC-,COM),((V(VC-,COM)-V(VIN,COM))*G),0)}
+.ends
+* Voltage-controlled current source with limits - gross clamp
+.subckt VCCS_LIM_GR VC+ VC- IOUT+ IOUT-
+.param Gain = 1
+.param Ipos = 20e-3
+.param Ineg = -20e-3
+G1 IOUT+ IOUT- VALUE={LIMIT(Gain*V(VC+,VC-),Ineg,Ipos)}
+.ends
+* Overload sense for Zo switches
+.subckt OL_SENSE COM SW+ OLN  OLP
+* pins          COM SW+ OLN OLP
+GSW+ COM SW+ Value = {IF((V(OLN,COM)>10e-3 | V(OLP,COM)>10e-3),1,0)}
+.ends
+* Voltage-controlled current source with limits - claw clamp
+.subckt VCCS_LIM_3 VC+ VC- IOUT+ IOUT-
+.param Gain = 1
+.param Ipos = 0.2
+.param Ineg = -0.2
+G1 IOUT+ IOUT- VALUE={LIMIT(Gain*V(VC+,VC-),Ineg,Ipos)}
+.ends
+* Voltage-controlled source with limits - Iout draw
+.subckt VCCS_Limit_IQ VC+ VC- IOUT+ IOUT-
+.param Gain = 1e-3
+G1 IOUT- IOUT+ VALUE={IF( (V(VC+,VC-)<=0),0,Gain*V(VC+,VC-) )}
+.ends

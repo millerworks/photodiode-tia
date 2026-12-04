@@ -1,0 +1,49 @@
+
+**** 03/26/24 12:37:42 *** PSpice 23.1.0 (29 September 2023) ** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-AC Simulation"  [ C:\Users\a0227588\Documents\Bitbucket_Repo\OPAx323\OPAx323-PSpiceFiles\SCHEMATIC1\AC Simul
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "AC Simulation.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "C:/Users/a0227588/Documents/Spice Models/OPAx323 Other/OPAx323.lib" 
+* From [PSPICE NETLIST] section of C:\SPB_Data-Silent\cdssetup\OrCAD_PSpice\23.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.AC DEC 100 10 100M
+---------------$
+ERROR(ORPSIM-16103): Invalid value
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source OPAX323
+X_U1         N00370 N00199 N00272 0 N00223 OPAX323
+C_C1         N00199 N00223  3.3p  TC=0,0 
+R_R1         N00199 N00223  2M TC=0,0 
+V_V1         N00272 0 5
+R_R2         N00370 N00272  13.7k TC=0,0 
+R_R3         0 N00370  280 TC=0,0 
+C_C2         0 N00370  1u  TC=0,0 
+C_C3         0 N00199  11p  TC=0,0 
+I_I1         N00199 0 DC 0Adc AC 1Aac 
+
+**** RESUMING "AC Simulation.cir" ****
+.END
+
