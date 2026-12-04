@@ -55,9 +55,12 @@ All simulations were run with the OPAx323 vendor model.
 | Cf sweep: 3.3 / 6.8 / 10 / 22 pF | Map the gain-bandwidth trade | −3 dB at 48 / **23** / 16 / 7 kHz; stable in every case |
 | Summing-node parasitic sweep | Sensitivity to layout-induced capacitance | No overshoot across the realistic layout range |
 
+![AC behavior](media/sim_AC_response.png)
+![DC behavior](media/sim_DC_response.png)
 ![Step response, Cf = 6.8 pF](media/sim_transient.png)
-![Cf sweep](media/sim_cf_sweep.png)
+![Cf sweep](media/sim_Cf_sweep.png)
 
+AC and DC simulation were also done for the initial circuit with a 5V supply.
 The simulation files are in `/ltspice`.
 
 ## 4. PCB Design
