@@ -5,11 +5,11 @@
       "Application": "Pcbnew",
       "Version": "10.0.7"
     },
-    "CreationDate": "2026-11-23T19:03:38+01:00"
+    "CreationDate": "2026-12-20T07:51:55+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "Photodiode_Readout_V2",
+      "Name": "Photodiode_Readout_V3",
       "GUID": "50686f74-6f64-4696-9f64-655f52656164",
       "Revision": "rev?"
     },
@@ -34,47 +34,47 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "Photodiode_Readout_V2-F_Cu.gbr",
+      "Path": "Photodiode_Readout_V3-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Photodiode_Readout_V2-B_Cu.gbr",
+      "Path": "Photodiode_Readout_V3-B_Cu.gbr",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Photodiode_Readout_V2-F_Paste.gbr",
+      "Path": "Photodiode_Readout_V3-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Photodiode_Readout_V2-B_Paste.gbr",
+      "Path": "Photodiode_Readout_V3-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Photodiode_Readout_V2-F_Silkscreen.gbr",
+      "Path": "Photodiode_Readout_V3-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Photodiode_Readout_V2-B_Silkscreen.gbr",
+      "Path": "Photodiode_Readout_V3-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Photodiode_Readout_V2-F_Mask.gbr",
+      "Path": "Photodiode_Readout_V3-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "Photodiode_Readout_V2-B_Mask.gbr",
+      "Path": "Photodiode_Readout_V3-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "Photodiode_Readout_V2-Edge_Cuts.gbr",
+      "Path": "Photodiode_Readout_V3-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

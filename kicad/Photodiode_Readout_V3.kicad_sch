@@ -1776,7 +1776,7 @@
 			(uuid "076870e7-f490-4007-9bcb-34f605a1ab81")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#PWR02")
 					(unit 1)
@@ -1854,7 +1854,7 @@
 			(uuid "b20bcf80-e684-4b72-a6d8-e795a4b96f01")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#PWR05")
 					(unit 1)
@@ -1934,7 +1934,7 @@
 			(uuid "769e08ed-23bf-4ac8-b3af-54e8d9eb7e6d")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "R3")
 					(unit 1)
@@ -2014,7 +2014,7 @@
 			(uuid "f182d0a0-adfc-473c-b756-5038404ea0ab")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "D1")
 					(unit 1)
@@ -2092,7 +2092,7 @@
 			(uuid "cc41102a-fadd-4135-b2ad-13d550daae91")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#PWR03")
 					(unit 1)
@@ -2226,7 +2226,7 @@
 			(uuid "d8b188df-22e2-4caf-b00f-d5e0264b1e34")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "U1")
 					(unit 1)
@@ -2308,7 +2308,7 @@
 			(uuid "95a1b9fb-cf52-4f3f-a37c-c2926d02ccb3")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "Cf1")
 					(unit 1)
@@ -2386,7 +2386,7 @@
 			(uuid "11a91b79-f850-4a86-819b-90c31ef81237")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#PWR07")
 					(unit 1)
@@ -2464,7 +2464,7 @@
 			(uuid "77cecfb1-4d5a-496b-8cee-9c03f0e209e3")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#FLG01")
 					(unit 1)
@@ -2546,7 +2546,7 @@
 			(uuid "af0f6922-fc50-47fe-8b9b-461362e2261f")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "Rf1")
 					(unit 1)
@@ -2624,7 +2624,7 @@
 			(uuid "44c38695-ce39-404d-a9ce-5d66fb9f1cb6")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#PWR06")
 					(unit 1)
@@ -2702,7 +2702,7 @@
 			(uuid "aacee225-2804-499d-afaf-3d4b3e151e3f")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#PWR01")
 					(unit 1)
@@ -2784,7 +2784,7 @@
 			(uuid "191ae57b-0e06-40c2-a33c-ad56d0026b55")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "R2")
 					(unit 1)
@@ -2866,7 +2866,7 @@
 			(uuid "3b70c274-c91c-4ed6-ac6f-50aa36f5899f")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "C2")
 					(unit 1)
@@ -2946,7 +2946,7 @@
 			(uuid "e89940c0-a4bd-4999-b035-9ff944235ea6")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "J2")
 					(unit 1)
@@ -3025,7 +3025,7 @@
 			(uuid "f818b330-175e-4ed9-8f2e-be2fedbe8006")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#FLG02")
 					(unit 1)
@@ -3105,7 +3105,7 @@
 			(uuid "d5a4b3d9-957c-4db6-8156-15838d98b42c")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "J1")
 					(unit 1)
@@ -3183,7 +3183,7 @@
 			(uuid "05c6e7ef-c219-4fa4-b52b-a95333d3c761")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "#PWR04")
 					(unit 1)
@@ -3265,7 +3265,7 @@
 			(uuid "96164526-1dbb-4fa3-b848-9707ce9b990a")
 		)
 		(instances
-			(project "Photodiode_Readout_V2"
+			(project "Photodiode_Readout_V3"
 				(path "/f345a558-ae24-46cd-a3fb-6a354f530f96"
 					(reference "C3")
 					(unit 1)

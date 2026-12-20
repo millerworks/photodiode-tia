@@ -1,6 +1,7 @@
 # Photodiode Transimpedance Amplifier
 
 A single-supply transimpedance amplifier (TIA) that converts the photocurrent of a BPW34 silicon photodiode into a ground-referenced voltage, readable by any ADC or microcontroller input.
+To simplify, it's a circuit with a photodiode and a section that amplifies the photodiode current output up to a usable voltage.
 
 The design is an adaptation of Texas Instruments' reference circuit ([sboa220b](https://www.ti.com/lit/an/sboa220b/sboa220b.pdf)), re-derived for a 3.3 V rail instead of 5 V. 
 Rf and the Vref divider component values were modified, and the feedback capacitor's value was selected by considering the amplifier's gain-bandwidth product.

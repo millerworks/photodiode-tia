@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Photodiode_Readout_V2.kicad_pro",
+    "filename": "Photodiode_Readout_V3.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -660,8 +660,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Photodiode_Readout_V2.kicad_sch",
-        "name": "Photodiode_Readout_V2",
+        "filename": "Photodiode_Readout_V3.kicad_sch",
+        "name": "Photodiode_Readout_V3",
         "uuid": "f345a558-ae24-46cd-a3fb-6a354f530f96"
       }
     ],
@@ -671,7 +671,7 @@
   "sheets": [
     [
       "f345a558-ae24-46cd-a3fb-6a354f530f96",
-      "Photodiode_Readout_V2"
+      "Photodiode_Readout_V3"
     ]
   ],
   "text_variables": {},
