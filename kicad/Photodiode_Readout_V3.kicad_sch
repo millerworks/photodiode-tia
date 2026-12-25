@@ -672,7 +672,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Simulation_SPICE:OPAMP"
+		(symbol "Project:OPAMP_323DCK"
 			(pin_names
 				(offset 0.254)
 			)
@@ -681,29 +681,27 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 3.81 3.175 0)
+			(property "Reference" "U1"
+				(at 7.62 5.1502 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "${SIM.PARAMS}"
-				(at 3.81 -3.175 0)
+			(property "Value" "OPA323"
+				(at 7.62 3.2451 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -792,7 +790,7 @@
 					)
 				)
 			)
-			(symbol "OPAMP_0_1"
+			(symbol "OPAMP_323DCK_0_1"
 				(polyline
 					(pts
 						(xy 5.08 0) (xy -5.08 5.08) (xy -5.08 -5.08) (xy 5.08 0)
@@ -806,7 +804,7 @@
 					)
 				)
 			)
-			(symbol "OPAMP_1_1"
+			(symbol "OPAMP_323DCK_1_1"
 				(pin input line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -825,10 +823,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "-"
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -843,10 +841,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -861,10 +859,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -2.54 -7.62 90)
-					(length 3.81)
-					(name "V-"
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "Out"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -879,10 +877,10 @@
 						)
 					)
 				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2101,7 +2099,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Simulation_SPICE:OPAMP")
+		(lib_id "Project:OPAMP_323DCK")
 		(at 153.67 115.57 0)
 		(unit 1)
 		(body_style 1)
@@ -2113,7 +2111,7 @@
 		(fields_autoplaced yes)
 		(uuid "6f1064ac-2033-463a-9a5f-da70593835ce")
 		(property "Reference" "U1"
-			(at 161.29 110.4198 0)
+			(at 163.83 109.1498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2123,7 +2121,7 @@
 			)
 		)
 		(property "Value" "OPA323"
-			(at 161.29 112.3249 0)
+			(at 163.83 111.6898 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
